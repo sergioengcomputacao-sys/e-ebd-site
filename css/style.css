@@ -98,9 +98,9 @@ footer {
 }
 
 .menu a {
-    color: white;
+    color: rgb(246, 249, 249);
     text-decoration: none;
-    font-size: 15px;
+    font-size: 20px;
     transition: color 0.3s;
 }
 
@@ -602,6 +602,7 @@ html {
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 1px;
+    transform: translateY(-20px);
 }
 
 .plano-preco {
@@ -2136,5 +2137,138 @@ main {
 
     .menino-animado .tela-celular {
         display: block;
+    }
+}
+/* =====================================
+   ANIMAÇÃO DA OFERTA BLACK FRIDAY
+===================================== */
+
+.black-friday-oferta {
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    padding: 25px 15px;
+    background: radial-gradient(
+        ellipse at top,
+        #204c70,
+        #091b2e
+    );
+    border: 1px solid #d4af37;
+    color: #ffffff;
+    text-align: center;
+}
+
+/* FAIXA DOURADA ANIMADA */
+
+.black-friday-faixa {
+    background: linear-gradient(
+        110deg,
+        #b88b27,
+        #ffe5a0,
+        #d4af37,
+        #b88b27
+    );
+
+    background-size: 250% 100%;
+    color: #102a43;
+    font-weight: 900;
+    letter-spacing: 3px;
+    animation: brilhoDourado 4s linear infinite;
+}
+
+/* SETAS ANIMADAS */
+
+.black-friday-seta {
+    color: #d4af37;
+    animation: movimentoSeta 1.5s ease-in-out infinite;
+}
+
+/* PREÇO PULSANTE */
+
+.black-friday-oferta .plano-preco strong {
+    display: inline-block;
+    color: #f6d879;
+    font-size: clamp(36px, 7vw, 52px);
+    animation: pulsarPreco 2.5s ease-in-out infinite;
+}
+
+/* DESCONTO ILUMINADO */
+
+.black-friday-desconto {
+    color: #f6d879;
+    background: rgba(212, 175, 55, 0.10);
+    border: 1px solid #d4af37;
+    border-radius: 30px;
+    animation: iluminarDesconto 3s ease-in-out infinite;
+}
+
+/* BOTÃO DE CADASTRO ANIMADO */
+
+.plano-botao {
+    background: linear-gradient(
+        110deg,
+        #d4af37,
+        #ffe5a0,
+        #d4af37
+    );
+
+    background-size: 200% 100%;
+    color: #102a43;
+    font-weight: bold;
+    animation: brilhoDourado 4s linear infinite;
+    transition: transform 0.3s;
+}
+
+.plano-botao:hover {
+    transform: scale(1.03);
+}
+
+/* MOVIMENTOS DAS ANIMAÇÕES */
+
+@keyframes brilhoDourado {
+    from {
+        background-position: 0% 50%;
+    }
+    to {
+        background-position: 250% 50%;
+    }
+}
+
+@keyframes pulsarPreco {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.045);
+        text-shadow: 0 0 18px #d4af3760;
+    }
+}
+
+@keyframes movimentoSeta {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(5px);
+    }
+}
+
+@keyframes iluminarDesconto {
+    0%, 100% {
+        box-shadow: 0 0 5px #d4af3720;
+    }
+    50% {
+        box-shadow: 0 0 18px #d4af3760;
+    }
+}
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .black-friday-oferta,
+    .black-friday-oferta *,
+    .plano-botao {
+        animation: none !important;
     }
 }
