@@ -2098,3 +2098,43 @@ main {
         position: absolute;
     }
 }
+/* CAPA RESPONSIVA UNIFICADA */
+
+@media (max-width: 600px) {
+
+    .hero {
+        display: block;
+        padding: 10px;
+    }
+
+    .hero-conteudo {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .hero-imagem {
+        display: block;
+        width: 100%;
+    }
+
+    .menino-animado {
+        position: relative;
+        width: 100%;
+        max-width: 450px;
+        margin: 0 auto;
+    }
+
+    .menino-animado img {
+        display: block;
+        width: 100%;
+        max-width: none;
+        max-height: none;
+        height: auto;
+        margin: 0;
+    }
+
+    .menino-animado .tela-celular {
+        display: block;
+    }
+}
