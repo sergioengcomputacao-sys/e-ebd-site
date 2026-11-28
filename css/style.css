@@ -1974,3 +1974,127 @@ main {
         padding: 12px 15px;
     }
 }
+/* CENTRALIZAÇÃO DO MENINO NO DESKTOP */
+
+@media (min-width: 601px) {
+
+    .hero-conteudo {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .hero-texto {
+        display: none;
+    }
+
+    .hero-imagem {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+    }
+
+    .hero {
+        padding: 20px 20px 30px;
+    }
+}
+/* IMAGEM COM VÍDEO SOBREPOSTO */
+
+.menino-animado {
+    position: relative;
+    display: block;
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.menino-animado img {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: auto;
+    margin: 0;
+}
+
+/* VÍDEO DENTRO DA TELA DO CELULAR */
+
+.menino-animado .tela-celular {
+    position: absolute;
+    top: 21.9%;
+    left: 64.3%;
+    width: 27%;
+    height: 34.5%;
+    object-fit: cover;
+    border-radius: 12% / 5%;
+    transform: skewX(-1.8deg);
+
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+    
+    z-index: 10;
+    pointer-events: none;
+}
+
+/* CENTRALIZAÇÃO NO DESKTOP */
+
+@media (min-width: 601px) {
+
+    .hero-conteudo {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .hero-imagem {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 10px 20px 25px;
+    }
+}
+
+/* ADAPTAÇÃO PARA CELULARES */
+
+@media (max-width: 600px) {
+
+    .menino-animado {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    .capa-mobile .menino-animado img {
+        width: 100%;
+        max-width: none;
+        max-height: none;
+        margin: 0;
+    }
+}
+/* ANIMAÇÃO EXCLUSIVA PARA CELULARES */
+
+@media (max-width: 600px) {
+
+    .capa-mobile .menino-animado {
+        position: relative;
+        display: block;
+        width: 100%;
+        max-width: 450px;
+        margin: 0 auto;
+    }
+
+    .capa-mobile .menino-animado img {
+        display: block;
+        width: 100%;
+        max-width: none;
+        max-height: none;
+        height: auto;
+        margin: 0;
+    }
+
+    .capa-mobile .tela-celular {
+        display: block;
+        position: absolute;
+    }
+}
