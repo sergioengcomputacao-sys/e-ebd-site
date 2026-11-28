@@ -216,68 +216,87 @@
 
         </div> <!-- FECHA hero-texto -->
 
-        <!-- COLUNA DIREITA: MENINO -->
-        <div class="hero-imagem">
-            <img
-                src="imagens/menino-celular.png"
-                alt="Menino segurando celular com o aplicativo e_EBD"
-                loading="eager"
-            >
-        </div> <!-- FECHA hero-imagem -->
+        <!-- MENINO COM CELULAR ANIMADO -->
+<div class="hero-imagem">
 
-    </div> <!-- FECHA hero-conteudo -->
+    <!-- MENINO ANIMADO NO CELULAR -->
+
+<div class="menino-animado">
+
+    <img src="imagens/menino-celular.png"
+         alt="Menino apresentando o e_EBD">
+
+    <video class="tela-celular"
+           autoplay
+           muted
+           loop
+           playsinline
+           preload="auto">
+
+        <source src="imagens/videos/videodacapa.mp4"
+                type="video/mp4">
+
+    </video>
+
+</div>
 
 </section>
 
 
 <!-- COMPARATIVO ANTES E DEPOIS -->
-<section class="secao-antes-depois">
+<!-- CAPA EXCLUSIVA PARA CELULARES -->
+<section class="capa-mobile">
 
-    <div class="container">
+    <div class="capa-mobile-conteudo">
 
-        <div class="comparativo-cabecalho">
-            <span>EVOLUÇÃO DA ESCOLA BÍBLICA DOMINICAL</span>
+        <div class="menino-animado">
 
-            <h2>Do papel para o digital!</h2>
+            <img src="imagens/menino-celular.png"
+                 alt="Menino apresentando o e_EBD">
 
-            <p>
-                Sua Escola Bíblica Dominical merece
-                mais praticidade, organização e tecnologia.
-            </p>
+            <video class="tela-celular"
+                   autoplay
+                   muted
+                   loop
+                   playsinline
+                   preload="auto">
+
+                <source src="imagens/videos/videodacapa.mp4"
+                        type="video/mp4">
+
+            </video>
+
         </div>
 
-        <div class="comparativo-grid">
+    </div>
 
-            <!-- ANTES -->
-            <div class="comparativo-card">
-                <span class="comparativo-etiqueta antes">
-                    ANTES
-                </span>
+</section>
 
-                <img
-                    src="imagens/ebd-antes.png"
-                    alt="Registro manual da Escola Bíblica Dominical"
-                    loading="lazy"
-                >
 
-                <h3>A irmã Maria do Carmo realizando a chamada</h3>
-                <p>Preenchimento manual de chamadas e relatórios.</p>
-            </div>
+<!-- SEÇÃO PRINCIPAL PARA DESKTOP -->
+<section id="inicio" class="hero">
 
-            <!-- DEPOIS -->
-            <div class="comparativo-card">
-                <span class="comparativo-etiqueta depois">
-                    DEPOIS
-                </span>
+    <div class="container hero-conteudo">
 
-                <img
-                    src="imagens/ebd-depois.png"
-                    alt="Chamada digital no aplicativo e_EBD"
-                    loading="lazy"
-                >
+        <div class="hero-imagem">
 
-                <h3>A irmã Maria do Carmos, agora com o e_EBD</h3>
-                <p>Chamada pelo celular de forma prática e rápida.</p>
+            <div class="menino-animado">
+
+                <img src="imagens/menino-celular.png"
+                     alt="Menino apresentando o e_EBD">
+
+                <video class="tela-celular"
+                       autoplay
+                       muted
+                       loop
+                       playsinline
+                       preload="auto">
+
+                    <source src="imagens/videos/videodacapa.mp4"
+                            type="video/mp4">
+
+                </video>
+
             </div>
 
         </div>
@@ -285,6 +304,7 @@
     </div>
 
 </section>
+
 <section id="planos" class="secao-planos">
 
     <div class="container">
@@ -1046,6 +1066,31 @@
 
 
     <script src="css/js/script.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const videos = document.querySelectorAll(".tela-celular");
+
+    videos.forEach(function (video) {
+
+        video.muted = true;
+        video.defaultMuted = true;
+        video.autoplay = true;
+        video.loop = true;
+        video.playsInline = true;
+
+        video.play().catch(function () {
+
+            document.addEventListener("touchstart", function () {
+                video.play().catch(console.log);
+            }, { once: true });
+
+        });
+
+    });
+
+});
+</script>
 
 </body>
 </html>
