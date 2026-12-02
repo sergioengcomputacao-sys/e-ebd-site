@@ -1664,13 +1664,15 @@ main {
 }
 
 .comparativo-etiqueta.antes {
-    background: #e5e7eb;
-    color: #243447;
+    background: #9b3030;
+    color: #ffffff;
+    animation: none;
 }
 
 .comparativo-etiqueta.depois {
     background: #d4af37;
     color: #102a43;
+    animation: none;
 }
 
 .comparativo-card h3 {
@@ -1679,7 +1681,7 @@ main {
 }
 
 .comparativo-card p {
-    color: #e4ebf2;
+    color: #010810;
 }
 
 @media (max-width: 600px) {
@@ -2270,5 +2272,159 @@ main {
     .black-friday-oferta *,
     .plano-botao {
         animation: none !important;
+    }
+}
+/* ======================================
+   COMPARATIVO ANTES E DEPOIS DO E_EBD
+====================================== */
+
+.secao-antes-depois {
+    padding: 40px 20px;
+    background: #102a43;
+    color: #ffffff;
+}
+
+.comparativo-cabecalho {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.comparativo-destaque {
+    color: #d4af37;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.comparativo-cabecalho h2 {
+    font-size: clamp(28px, 5vw, 42px);
+    margin: 15px 0;
+    color: #ffffff;
+}
+
+.comparativo-cabecalho p {
+    color: #dce5ed;
+    line-height: 1.6;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.comparativo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.comparativo-card {
+    position: relative;
+    background: #173f63;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid #ffffff20;
+    text-align: center;
+    transition: transform 0.4s,
+                box-shadow 0.4s;
+}
+
+.comparativo-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px #00000040;
+}
+
+.comparativo-card img {
+    display: block;
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.comparativo-etiqueta {
+    display: block;
+    padding: 15px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 16px;
+}
+
+.comparativo-etiqueta.antes {
+    background: #9b3030;
+    color: #ffffff;
+}
+
+.comparativo-etiqueta.depois {
+    background: linear-gradient(
+        110deg,
+        #b88b27,
+        #ffe5a0,
+        #d4af37
+    );
+
+    background-size: 200% 100%;
+    color: #102a43;
+    animation: brilhoComparativo 4s linear infinite;
+}
+
+.comparativo-card h3 {
+    color: #d4af37;
+    font-size: 22px;
+    margin: 20px 15px 10px;
+}
+
+.comparativo-card p {
+    padding: 0 20px 25px;
+    color: #dce5ed;
+    line-height: 1.6;
+}
+
+.comparativo-frase {
+    text-align: center;
+    font-size: clamp(18px, 3vw, 25px);
+    font-weight: bold;
+    color: #d4af37;
+    margin: 30px auto 0;
+}
+
+@keyframes brilhoComparativo {
+    from {
+        background-position: 0% 50%;
+    }
+
+    to {
+        background-position: 200% 50%;
+    }
+}
+
+/* RESPONSIVIDADE PARA CELULARES */
+
+@media (max-width: 600px) {
+
+    .secao-antes-depois {
+        padding: 30px 15px;
+    }
+
+    .comparativo-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .comparativo-card h3 {
+        font-size: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .comparativo-etiqueta.depois {
+        animation: none;
+    }
+}
+@media (max-width: 600px) {
+
+    .comparativo-card img {
+        height: 280px;
+        object-fit: cover;
+        object-position: center;
     }
 }
