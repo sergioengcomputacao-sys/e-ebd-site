@@ -1,0 +1,231 @@
+
+.pagina-videos {
+    margin: 0;
+    padding: 0;
+    background: #102940;
+    color: #ffffff;
+}
+
+.pagina-videos main {
+    background: #102940;
+}
+
+.pagina-videos .menu a.menu-ativo {
+    color: #dcb44e;
+}
+
+.pagina-videos .videos-cabecalho {
+    text-align: center;
+    margin: 0 auto 45px;
+}
+
+/* APRENDA NO SEU RITMO */
+
+.pagina-videos .videos-subtitulo {
+    display: inline-block;
+    color: #d4af37;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 16px;
+}
+
+/* TÍTULO PRINCIPAL */
+
+.pagina-videos .videos-cabecalho h2 {
+    color: #ffffff;
+    font-size: clamp(28px, 4vw, 38px);
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+/* TEXTO DE APRESENTAÇÃO */
+
+.pagina-videos .videos-cabecalho p {
+    color: #dce6f0;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* ========================================
+   GRADE E CARTÕES DE TREINAMENTO
+======================================== */
+
+.pagina-videos .videos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    align-items: stretch;
+}
+
+.pagina-videos .video-card {
+    min-width: 0;
+    background: #17354f;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+    padding: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pagina-videos .video-card:hover,
+.pagina-videos .video-card:focus-within {
+    border-color: #dcb44e;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* ========================================
+   PLAYERS VERTICAIS
+   Compatíveis com arquivos MP4 e YouTube.
+======================================== */
+
+.pagina-videos .video-player {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pagina-videos .video-player video,
+.pagina-videos .video-player iframe {
+    display: block;
+    width: 100%;
+    max-width: 260px;
+    height: auto;
+    aspect-ratio: 9 / 16;
+    border: 0;
+    border-radius: 12px;
+    background: #08192b;
+}
+
+.pagina-videos .video-player video {
+    object-fit: contain;
+}
+
+/* ========================================
+   DESCRIÇÃO DOS TREINAMENTOS
+======================================== */
+
+.pagina-videos .video-conteudo {
+    padding: 22px 0 5px;
+    text-align: left;
+}
+
+.pagina-videos .video-etiqueta {
+    display: inline-block;
+    color: #dcb44e;
+    background: rgba(220, 180, 78, 0.10);
+    border-radius: 6px;
+    padding: 7px 12px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.pagina-videos .video-conteudo h3 {
+    color: #ffffff;
+    font-size: 20px;
+    line-height: 1.4;
+    margin: 0 0 12px;
+}
+
+.pagina-videos .video-conteudo p {
+    color: #bdcddd;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* ========================================
+   BOTÃO DE RETORNO
+======================================== */
+
+.pagina-videos .videos-acoes {
+    margin-top: 36px;
+    text-align: center;
+}
+
+.pagina-videos .botao-voltar {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 100%;
+    min-height: 48px;
+    background: #dcb44e;
+    color: #102a43;
+    border-radius: 10px;
+    padding: 12px 24px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+.pagina-videos .botao-voltar:hover {
+    background: #f6df94;
+}
+
+.pagina-videos .botao-voltar:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 4px;
+}
+
+/* ========================================
+   RESPONSIVIDADE - TABLETS
+======================================== */
+
+@media (max-width: 992px) {
+    .pagina-videos .videos-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* ========================================
+   RESPONSIVIDADE - CELULARES
+======================================== */
+
+@media (max-width: 600px) {
+    .pagina-videos .secao-videos {
+        padding: 40px 0;
+    }
+
+    .pagina-videos .videos-cabecalho {
+        margin-bottom: 30px;
+    }
+
+    .pagina-videos .videos-cabecalho p {
+        font-size: 14px;
+    }
+
+    .pagina-videos .videos-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .pagina-videos .video-card {
+        max-width: 380px;
+        width: 100%;
+        margin: 0 auto;
+        padding: 16px;
+    }
+
+    .pagina-videos .video-player video,
+    .pagina-videos .video-player iframe {
+        max-width: 280px;
+    }
+
+    .pagina-videos .video-conteudo h3 {
+        font-size: 18px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pagina-videos .video-card,
+    .pagina-videos .botao-voltar {
+        transition: none;
+    }
+}
