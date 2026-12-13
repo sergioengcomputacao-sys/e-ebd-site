@@ -310,49 +310,61 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 
-    /* DESLIZAMENTO COM O DEDO */
+    /* DESLIZAMENTO COM O DEDO E MOUSE */
 
-    let inicioX = 0;
+let inicioX = 0;
+let inicioY = 0;
+let deslizando = false;
 
-    let inicioY = 0;
+janela.addEventListener("pointerdown", function (evento) {
 
-    janela.addEventListener("touchstart", function (evento) {
+    if (!evento.isPrimary || evento.button !== 0) return;
 
-        inicioX = evento.touches[0].clientX;
+    inicioX = evento.clientX;
+    inicioY = evento.clientY;
 
-        inicioY = evento.touches[0].clientY;
+    deslizando = true;
 
-    }, { passive: true });
+    janela.setPointerCapture(evento.pointerId);
 
+});
 
-    janela.addEventListener("touchend", function (evento) {
+janela.addEventListener("pointerup", function (evento) {
 
-        const finalX = evento.changedTouches[0].clientX;
+    if (!deslizando || !evento.isPrimary) return;
 
-        const finalY = evento.changedTouches[0].clientY;
+    deslizando = false;
 
-        const distanciaX = inicioX - finalX;
+    const distanciaX = inicioX - evento.clientX;
+    const distanciaY = inicioY - evento.clientY;
 
-        const distanciaY = inicioY - finalY;
+    if (Math.abs(distanciaX) > Math.abs(distanciaY)) {
 
-        if (Math.abs(distanciaX) > Math.abs(distanciaY)) {
+        if (distanciaX > 30) {
 
-            if (distanciaX > 50) {
+            proximaImagem();
 
-                proximaImagem();
+        } else if (distanciaX < -30) {
 
-            } else if (distanciaX < -50) {
-
-                imagemAnterior();
-
-            }
+            imagemAnterior();
 
         }
 
-    }, { passive: true });
+    }
 
+});
 
-    /* INICIALIZAR CARROSSEL */
+janela.addEventListener("pointercancel", function () {
+
+    deslizando = false;
+
+});
+
+janela.addEventListener("dragstart", function (evento) {
+
+    evento.preventDefault();
+
+});
 
     atualizarCarrossel();
 
