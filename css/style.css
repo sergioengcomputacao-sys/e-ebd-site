@@ -2583,3 +2583,20 @@ main {
         gap: 25px;
     }
 }
+/* CORREÇÃO DO DESLIZAMENTO MOBILE */
+
+.carrossel-janela {
+    touch-action: pan-y;
+    user-select: none;
+    -webkit-user-select: none;
+    cursor: grab;
+}
+
+.carrossel-janela:active {
+    cursor: grabbing;
+}
+
+.carrossel-item img {
+    -webkit-user-drag: none;
+    user-select: none;
+}
