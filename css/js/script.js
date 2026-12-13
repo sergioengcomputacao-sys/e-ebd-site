@@ -206,5 +206,154 @@ if (botaoMenuMobile && menuPrincipal) {
     });
 
 }
+/* ========================================
+   CARROSSEL DE IMAGENS DO e_EBD
+======================================== */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const carrossel = document.querySelector(".carrossel-galeria");
+
+    if (!carrossel) return;
+
+    const faixa = carrossel.querySelector(".carrossel-faixa");
+
+    const janela = carrossel.querySelector(".carrossel-janela");
+
+    const itens = carrossel.querySelectorAll(".carrossel-item");
+
+    const anterior = document.getElementById("carrossel-anterior");
+
+    const proximo = document.getElementById("carrossel-proximo");
+
+    const contador = document.getElementById("carrossel-contador");
+
+    const indicadores = document.getElementById("carrossel-indicadores");
+
+    let indiceAtual = 0;
+
+    const total = itens.length;
+
+    if (total === 0) return;
 
 
+    /* ATUALIZAR CARROSSEL */
+
+    function atualizarCarrossel() {
+
+        faixa.style.transform =
+            `translateX(-${indiceAtual * 100}%)`;
+
+        contador.textContent =
+            `${indiceAtual + 1} / ${total}`;
+
+        indicadores.querySelectorAll("button").forEach((botao, indice) => {
+
+            botao.classList.toggle("ativo", indice === indiceAtual);
+
+            botao.setAttribute("aria-current", indice === indiceAtual);
+
+        });
+
+    }
+
+
+    /* PRÓXIMA IMAGEM */
+
+    function proximaImagem() {
+
+        indiceAtual = (indiceAtual + 1) % total;
+
+        atualizarCarrossel();
+
+    }
+
+
+    /* IMAGEM ANTERIOR */
+
+    function imagemAnterior() {
+
+        indiceAtual = (indiceAtual - 1 + total) % total;
+
+        atualizarCarrossel();
+
+    }
+
+
+    /* EVENTOS DE CLIQUE */
+
+    proximo.addEventListener("click", proximaImagem);
+
+    anterior.addEventListener("click", imagemAnterior);
+
+
+    /* CRIAR INDICADORES DE PÁGINA */
+
+    itens.forEach((item, indice) => {
+
+        const botao = document.createElement("button");
+
+        botao.type = "button";
+
+        botao.setAttribute("aria-label", `Visualizar tela ${indice + 1}`);
+
+        botao.addEventListener("click", function () {
+
+            indiceAtual = indice;
+
+            atualizarCarrossel();
+
+        });
+
+        indicadores.appendChild(botao);
+
+    });
+
+
+    /* DESLIZAMENTO COM O DEDO */
+
+    let inicioX = 0;
+
+    let inicioY = 0;
+
+    janela.addEventListener("touchstart", function (evento) {
+
+        inicioX = evento.touches[0].clientX;
+
+        inicioY = evento.touches[0].clientY;
+
+    }, { passive: true });
+
+
+    janela.addEventListener("touchend", function (evento) {
+
+        const finalX = evento.changedTouches[0].clientX;
+
+        const finalY = evento.changedTouches[0].clientY;
+
+        const distanciaX = inicioX - finalX;
+
+        const distanciaY = inicioY - finalY;
+
+        if (Math.abs(distanciaX) > Math.abs(distanciaY)) {
+
+            if (distanciaX > 50) {
+
+                proximaImagem();
+
+            } else if (distanciaX < -50) {
+
+                imagemAnterior();
+
+            }
+
+        }
+
+    }, { passive: true });
+
+
+    /* INICIALIZAR CARROSSEL */
+
+    atualizarCarrossel();
+
+});
