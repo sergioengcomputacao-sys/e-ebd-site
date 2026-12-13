@@ -1,6 +1,3 @@
-/* e_EBD — CSS refatorado | ordem de cascata preservada */
-
-/* CONFIGURAÇÕES GERAIS */
 
 * {
     margin: 0;
@@ -441,112 +438,6 @@ html {
     .imagem-galeria {
         height: 350px;
     }
-}
-
-/* VÍDEOS */
-
-.secao-videos {
-    background: linear-gradient(
-        135deg,
-        #102a43,
-        #173f63
-    );
-    padding: 90px 20px;
-    scroll-margin-top: 20px;
-}
-
-.videos-cabecalho {
-    text-align: center;
-    max-width: 800px;
-    margin: 0 auto 50px;
-}
-
-.videos-cabecalho h2 {
-    color: #ffffff;
-    font-size: 34px;
-    margin-bottom: 20px;
-}
-
-.videos-cabecalho p {
-    color: #dce6f0;
-    font-size: 17px;
-}
-
-.videos-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 30px;
-}
-
-.video-card {
-    background-color: #ffffff;
-    border-radius: 16px;
-    overflow: hidden;
-    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.18);
-}
-
-.video-player {
-    position: relative;
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    background-color: #071b2d;
-}
-
-.video-player iframe {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    border: none;
-}
-
-.video-informacoes {
-    padding: 28px;
-    text-align: left;
-}
-
-.video-etiqueta {
-    display: inline-block;
-    color: #b08d22;
-    font-size: 12px;
-    font-weight: bold;
-    margin-bottom: 12px;
-}
-
-.video-informacoes h3 {
-    color: #102a43;
-    font-size: 23px;
-    margin-bottom: 15px;
-}
-
-.video-informacoes p {
-    color: #526477;
-    font-size: 15px;
-    line-height: 1.7;
-}
-
-@media (max-width: 800px) {
-    .videos-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .videos-cabecalho h2 {
-        font-size: 27px;
-    }
-
-    .video-informacoes {
-        padding: 22px;
-    }
-}
-
-.video-player video {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    background-color: #071b2d;
-    border: none;
 }
 
 /* PLANOS */
@@ -1285,21 +1176,6 @@ main {
     }
 }
 
-.video-player {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    overflow: hidden;
-    background: #000;
-    border-radius: 12px;
-}
-
-.video-player iframe {
-    display: block;
-    width: 100%;
-    height: 100%;
-    border: none;
-}
-
 /* BLACK FRIDAY */
 
 .black-friday-oferta {
@@ -1731,16 +1607,6 @@ main {
         object-fit: contain;
         margin: 15px auto;
     }
-}
-
-.video-player video {
-    display: block;
-    width: 100%;
-    height: 100%;
-    aspect-ratio: 16 / 9;
-    object-fit: contain;
-    border-radius: 12px;
-    background: #000000;
 }
 
 /* PÁGINA SOBRE */
@@ -2426,5 +2292,294 @@ main {
         height: 280px;
         object-fit: cover;
         object-position: center;
+    }
+}
+
+/* ========================================
+   APRESENTAÇÃO COMERCIAL - PÁGINA INICIAL
+======================================== */
+
+.secao-apresentacao {
+    background: #102a43;
+    color: #ffffff;
+    padding: 55px 20px;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+.apresentacao-cabecalho {
+    max-width: 680px;
+    margin: 0 auto 28px;
+}
+
+.apresentacao-cabecalho > span {
+    display: inline-block;
+    color: #d4af37;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.apresentacao-cabecalho h2 {
+    color: #ffffff;
+    font-size: clamp(26px, 4vw, 38px);
+    line-height: 1.25;
+    margin: 0 0 12px;
+}
+
+.apresentacao-cabecalho p {
+    color: #dce6f0;
+    font-size: 16px;
+    margin: 0;
+}
+
+/* Player independente dos vídeos de treinamento */
+.apresentacao-video {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.apresentacao-video video {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 70vh;
+    aspect-ratio: auto 16 / 9;
+    object-fit: contain;
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    border-radius: 14px;
+    background: #08192b;
+}
+
+/* Convite para a central de treinamentos */
+.chamada-treinamento {
+    max-width: 760px;
+    margin: 28px auto 0;
+    padding: 28px 20px;
+    border: 1px solid rgba(212, 175, 55, 0.28);
+    border-radius: 14px;
+    background: #17354f;
+}
+
+.chamada-treinamento h3 {
+    color: #ffffff;
+    font-size: clamp(20px, 3vw, 26px);
+    line-height: 1.3;
+    margin: 0 0 10px;
+}
+
+.chamada-treinamento p {
+    color: #dce6f0;
+    font-size: 15px;
+    margin: 0 0 20px;
+}
+
+.secao-apresentacao .botao-treinamento {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 100%;
+    min-height: 48px;
+    padding: 14px 24px;
+    background: linear-gradient(110deg, #d4af37, #f6df94, #d4af37);
+    color: #102a43;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    text-transform: uppercase;
+    line-height: 1.4;
+    border-radius: 10px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.secao-apresentacao .botao-treinamento:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(212, 175, 55, 0.28);
+}
+
+.secao-apresentacao .botao-treinamento:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+    .secao-apresentacao {
+        padding: 35px 16px;
+    }
+
+    .secao-apresentacao .container {
+        width: 100%;
+    }
+
+    .chamada-treinamento {
+        padding: 22px 14px;
+    }
+
+    .secao-apresentacao .botao-treinamento {
+        width: 100%;
+        font-size: 13px;
+        padding: 12px 14px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .secao-apresentacao .botao-treinamento {
+        transition: none;
+    }
+
+    .secao-apresentacao .botao-treinamento:hover {
+        transform: none;
+    }
+}
+/* ========================================
+   CARROSSEL DE IMAGENS DO e_EBD
+======================================== */
+
+.carrossel-galeria {
+    width: 100%;
+    max-width: 420px;
+    margin: 35px auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 24px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.10);
+}
+
+/* JANELA DE VISUALIZAÇÃO */
+
+.carrossel-janela {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 16px;
+    touch-action: pan-y;
+}
+
+/* FAIXA HORIZONTAL */
+
+.carrossel-faixa {
+    display: flex;
+    width: 100%;
+    transition: transform 0.4s ease;
+}
+
+/* CADA TELA DO APLICATIVO */
+
+.carrossel-item {
+    flex: 0 0 100%;
+    min-width: 0;
+    margin: 0;
+    text-align: center;
+}
+
+/* IMAGENS */
+
+.carrossel-item img {
+    display: block;
+    width: 100%;
+    height: 450px;
+    object-fit: contain;
+    background: #edf1f5;
+    border-radius: 14px;
+}
+
+/* TÍTULO DE CADA IMAGEM */
+
+.carrossel-item figcaption {
+    color: #102a43;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 20px 10px;
+}
+
+/* CONTROLES DE NAVEGAÇÃO */
+
+.carrossel-controles {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 10px;
+}
+
+/* BOTÕES ANTERIOR E PRÓXIMO */
+
+.carrossel-botao {
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: #102a43;
+    color: #ffffff;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.carrossel-botao:hover {
+    background: #d4af37;
+    color: #102a43;
+}
+
+/* CONTADOR DE TELAS */
+
+#carrossel-contador {
+    color: #102a43;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* INDICADORES DE PÁGINA */
+
+.carrossel-indicadores {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.carrossel-indicadores button {
+    width: 10px;
+    height: 10px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: #c5cdd6;
+    cursor: pointer;
+}
+
+.carrossel-indicadores button.ativo {
+    background: #d4af37;
+}
+
+/* INSTRUÇÃO DE NAVEGAÇÃO */
+
+.carrossel-instrucao {
+    color: #64748b;
+    font-size: 13px;
+    text-align: center;
+    margin: 18px 0 0;
+}
+
+/* RESPONSIVIDADE PARA CELULARES */
+
+@media (max-width: 600px) {
+
+    .carrossel-galeria {
+        max-width: 360px;
+        padding: 12px;
+    }
+
+    .carrossel-item img {
+        height: 380px;
+    }
+
+    .carrossel-item figcaption {
+        font-size: 17px;
+    }
+
+    .carrossel-controles {
+        gap: 25px;
     }
 }
