@@ -2600,3 +2600,326 @@ main {
     -webkit-user-drag: none;
     user-select: none;
 }
+/* LOGOMARCA */
+.logo {
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+    font-size: 28px;
+    font-weight: 900;
+    color: #101d38;
+}
+
+/* IMAGEM DA LOGOMARCA */
+.logo img {
+    width: 280px;
+    height: auto;
+    border-radius: 11px;
+    margin-right: 9px;
+}
+
+/* COR DOURADA DO EBD */
+.logo b {
+    color: #bd8b35;
+}
+/* ORGANIZAÇÃO DO MENU */
+@media (min-width: 1024px) {
+
+    .menu {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: nowrap;
+    }
+
+    .menu a {
+        white-space: nowrap;
+        font-size: 16px;
+        text-align: center;
+    }
+
+}
+/* ALINHAMENTO DA LOGOMARCA */
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 15px;
+}
+
+/* TEXTOS DA LOGOMARCA */
+.logo-texto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+}
+
+.logo-texto h1 {
+    margin: 0;
+}
+
+.logo-texto span {
+    margin: 0;
+}
+/* ORGANIZAÇÃO DO CABEÇALHO */
+@media (min-width: 1024px) {
+
+    .cabecalho-conteudo {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+    }
+
+}
+/* ================================
+   IDENTIFICAÇÃO EMPRESARIAL
+================================ */
+
+.rodape-inferior {
+    text-align: center;
+    padding: 25px 0;
+}
+
+.dados-empresa {
+    margin-bottom: 15px;
+}
+
+.rodape-inferior .nome-empresa {
+    color: #D4AF37;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 6px;
+}
+
+.rodape-inferior .cnpj-empresa {
+    color: #FFFFFF;
+    font-size: 15px;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.rodape-inferior .direitos-autorais {
+    color: #CBD5E1;
+    font-size: 14px;
+    margin: 0;
+}
+/* ======================================
+   PÁGINA QUEM SOMOS NÓS
+====================================== */
+
+.quem-somos {
+    background-color: #102A43;
+}
+
+/* SEÇÃO DE APRESENTAÇÃO */
+
+.apresentacao-empresa {
+    background: linear-gradient(
+        135deg,
+        #102A43 0%,
+        #163D5C 100%
+    );
+
+    padding: 70px 0;
+    text-align: center;
+}
+
+/* TÍTULO PRINCIPAL */
+
+.apresentacao-empresa h1 {
+    font-size: 42px;
+    color: #fdfdfe;
+    margin-bottom: 15px;
+}
+
+/* NOME DA EMPRESA */
+
+.apresentacao-empresa h2 {
+    font-size: 30px;
+    color: #F5B932;
+    font-weight: 700;
+    margin-bottom: 35px;
+}
+
+/* CONTAINER DA IMAGEM */
+
+.imagem-empresa {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 35px;
+}
+
+/* IMAGEM CENTRAL */
+
+.imagem-empresa img {
+    width: 450px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+/* DESCRIÇÃO DA EMPRESA */
+
+.descricao-empresa {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* PARÁGRAFOS */
+
+.descricao-empresa p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #FFFFFF;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* ADAPTAÇÃO PARA CELULARES */
+
+@media (max-width: 768px) {
+
+    .apresentacao-empresa {
+        padding: 35px 0;
+    }
+
+    .apresentacao-empresa h1 {
+        font-size: 32px;
+    }
+
+    .apresentacao-empresa h2 {
+        font-size: 23px;
+    }
+
+    .descricao-empresa p {
+        font-size: 16px;
+        text-align: left;
+    }
+
+}
+/* ======================================
+   SEÇÃO CONHEÇA O FUNDADOR
+====================================== */
+
+.fundador {
+    background-color: #FFFFFF;
+    padding: 70px 0;
+}
+
+/* CABEÇALHO DO FUNDADOR */
+
+.fundador-cabecalho {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.fundador-cabecalho span {
+    color: #936A12;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.fundador-cabecalho h2 {
+    color: #102A43;
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.fundador-cabecalho h3 {
+    color: #334155;
+    font-size: 26px;
+    font-weight: 600;
+}
+
+/* HISTÓRIA PROFISSIONAL */
+
+.fundador-historia {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.fundador-historia p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #334155;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+/* FORMAÇÃO ACADÊMICA */
+
+.formacao-academica {
+    max-width: 850px;
+    margin: 40px auto 0;
+    background-color: #F5F7FA;
+    padding: 35px;
+    border-left: 5px solid #D4AF37;
+    border-radius: 12px;
+}
+
+.formacao-academica h3 {
+    color: #102A43;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.formacao-academica ul {
+    list-style: none;
+    padding: 0;
+}
+
+.formacao-academica li {
+    color: #334155;
+    font-size: 17px;
+    padding: 12px 0;
+    text-align: left;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+/* SÍMBOLO DE CONFIRMAÇÃO */
+
+.formacao-academica li::before {
+    content: "✓";
+    color: #936A12;
+    font-weight: bold;
+    margin-right: 12px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    .fundador {
+        padding: 40px 0;
+    }
+
+    .fundador-cabecalho h2 {
+        font-size: 30px;
+    }
+
+    .fundador-cabecalho h3 {
+        font-size: 22px;
+    }
+
+    .fundador-historia p {
+        font-size: 16px;
+        text-align: left;
+    }
+
+    .formacao-academica {
+        padding: 20px;
+    }
+
+    .formacao-academica li {
+        font-size: 15px;
+    }
+
+}

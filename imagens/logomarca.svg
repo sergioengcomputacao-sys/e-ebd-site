@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000"
+     height="528"
+     viewBox="0 0 200 200">
+
+    <title>e_EBD</title>
+
+    <!-- FUNDO TRANSPARENTE -->
+    <rect width="200"
+          height="200"
+          fill="none"/>
+
+    <!-- ARCO DOURADO SUPERIOR -->
+    <path d="M 18 100 A 82 82 0 0 1 182 100"
+          fill="none"
+          stroke="#F5B932"
+          stroke-width="6"
+          stroke-linecap="round"/>
+
+    <!-- CAPA DOURADA DA BÍBLIA -->
+    <path d="M 25 92
+             L 8 161
+             Q 58 147 100 174
+             Q 142 147 192 161
+             L 175 92
+             Z"
+          fill="#F5B932"/>
+
+    <!-- MARCADOR DA BÍBLIA -->
+    <path d="M 132 150
+             L 132 185
+             L 142 178
+             L 152 185
+             L 152 150 Z"
+          fill="#F5B932"/>
+
+    <!-- PÁGINA ESQUERDA -->
+    <path d="M 100 98
+             Q 75 70 35 78
+             L 20 150
+             Q 65 139 100 167
+             Z"
+          fill="#FFFFFF"
+          stroke="#001B48"
+          stroke-width="4"
+          stroke-linejoin="round"/>
+
+    <!-- PÁGINA DIREITA -->
+    <path d="M 100 98
+             Q 125 70 165 78
+             L 180 150
+             Q 135 139 100 167
+             Z"
+          fill="#FFFFFF"
+          stroke="#001B48"
+          stroke-width="4"
+          stroke-linejoin="round"/>
+
+    <!-- LETRA e -->
+    <text x="66"
+          y="135"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="65"
+          font-weight="bold"
+          font-style="italic"
+          fill="#001B48">e</text>
+
+    <!-- SÍMBOLO DE INTERNET / WI-FI -->
+    <g fill="none"
+       stroke="#F5B932"
+       stroke-width="5"
+       stroke-linecap="round">
+
+        <!-- PRIMEIRA ONDA -->
+        <path d="M 52 62 Q 73 45 94 62"/>
+
+        <!-- SEGUNDA ONDA -->
+        <path d="M 59 70 Q 73 58 87 70"/>
+
+        <!-- TERCEIRA ONDA -->
+        <path d="M 66 78 Q 73 72 80 78"/>
+
+    </g>
+
+    <!-- PONTO DO WI-FI -->
+    <circle cx="73"
+            cy="86"
+            r="3.5"
+            fill="#F5B932"/>
+
+</svg>
