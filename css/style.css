@@ -2923,3 +2923,43 @@ main {
     }
 
 }
+/* ======================================
+   CORREÇÃO DE CONTRASTE - QUEM SOMOS
+====================================== */
+
+/* FUNDO AZUL */
+.quem-somos .apresentacao-empresa {
+    background-color: #102A43;
+}
+
+/* TÍTULO PRINCIPAL */
+.quem-somos .apresentacao-empresa h1 {
+    color: #FFFFFF;
+}
+
+/* NOME DA EMPRESA */
+.quem-somos .apresentacao-empresa h2 {
+    color: #F5B932;
+}
+
+/* TEXTO DE APRESENTAÇÃO */
+.quem-somos .descricao-empresa p {
+    color: #FFFFFF;
+}
+
+/* FUNDO DA SEÇÃO DO FUNDADOR */
+.quem-somos .fundador {
+    background-color: #FFFFFF;
+}
+
+/* TÍTULOS DO FUNDADOR */
+.quem-somos .fundador h2,
+.quem-somos .fundador h3 {
+    color: #102A43;
+}
+
+/* HISTÓRIA E FORMAÇÃO */
+.quem-somos .fundador p,
+.quem-somos .formacao-academica li {
+    color: #334155;
+}
