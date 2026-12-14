@@ -62,6 +62,49 @@
 
     <!-- CSS PRINCIPAL -->
     <link rel="stylesheet" href="css/style.css?v=3">
+    <!-- Ajustes exclusivos da página inicial em telas pequenas -->
+    <style>
+        @media (max-width: 600px) {
+            .cabecalho .cabecalho-conteudo {
+                grid-template-columns: minmax(0, 1fr) 46px;
+                column-gap: 12px;
+            }
+
+            .cabecalho .logo {
+                min-width: 0;
+                gap: 8px;
+                white-space: normal;
+            }
+
+            .cabecalho .logo > a {
+                flex: 0 0 auto;
+            }
+
+            .cabecalho .logo img {
+                display: block;
+                width: clamp(72px, 25vw, 112px);
+                height: auto;
+                margin: 0;
+            }
+
+            .cabecalho .logo-texto {
+                min-width: 0;
+                line-height: 1.25;
+                overflow-wrap: anywhere;
+            }
+
+            .cabecalho .logo-texto h1 {
+                font-size: clamp(20px, 6vw, 27px);
+            }
+
+            .plano-card .black-friday-faixa {
+                max-width: 100%;
+                white-space: normal;
+                padding-inline: 12px;
+                font-size: clamp(16px, 5vw, 22px);
+            }
+        }
+    </style>
 </head>
 
 
