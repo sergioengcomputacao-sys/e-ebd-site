@@ -1921,7 +1921,7 @@ main {
     transform: skewX(-1.8deg);
 
     clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
-    
+
     z-index: 10;
     pointer-events: none;
 }
@@ -2944,4 +2944,163 @@ main {
         font-size: 15px;
     }
 
+}
+
+/* ==========================================
+   CHAMADA - COMO CHEGAMOS ATÉ AQUI?
+========================================== */
+
+#chamada-historia {
+    padding: 45px 20px;
+    background: #f4f7fb;
+}
+
+#chamada-historia .chamada-historia-conteudo {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 35px 25px;
+    background: linear-gradient(135deg, #06152b, #163d5c);
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 27, 72, 0.15);
+    box-sizing: border-box;
+}
+
+/* SUBTÍTULO DOURADO */
+
+#chamada-historia .chamada-historia-subtitulo {
+    color: #f5d77b;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+/* TÍTULO PRINCIPAL */
+
+#chamada-historia h2 {
+    color: #ffffff;
+    font-size: clamp(25px, 4vw, 36px);
+    margin: 15px 0 25px;
+    line-height: 1.3;
+}
+
+/* CONJUNTO DE IMAGENS */
+
+#chamada-historia .chamada-historia-imagens {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    max-width: 650px;
+    margin: 0 auto 25px;
+}
+
+/* IMAGENS HISTÓRICAS */
+
+#chamada-historia .chamada-historia-imagens img {
+    display: block;
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid rgba(212, 175, 55, 0.5);
+    box-sizing: border-box;
+    transition: transform 0.4s ease;
+}
+
+/* IMAGEM DO CELULAR */
+
+#chamada-historia .chamada-historia-imagens img:last-child {
+    object-fit: contain;
+    background: #001b48;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+#chamada-historia .chamada-historia-imagens img:hover {
+    transform: translateY(-5px);
+}
+
+/* FRASE DE IMPACTO */
+
+#chamada-historia h3 {
+    color: #f5d77b;
+    font-size: clamp(19px, 3vw, 25px);
+    margin: 20px 0 12px;
+}
+
+/* DESCRIÇÃO */
+
+#chamada-historia p {
+    max-width: 620px;
+    margin: 0 auto 25px;
+    color: #dce5f0;
+    font-size: 15px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* BOTÃO DOURADO */
+
+#chamada-historia .chamada-historia-botao {
+    display: inline-block;
+    padding: 14px 28px;
+    background: linear-gradient(135deg, #d4af37, #f5d77b);
+    color: #001b48;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(212, 175, 55, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#chamada-historia .chamada-historia-botao:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(212, 175, 55, 0.45);
+}
+
+/* RESPONSIVIDADE PARA CELULARES */
+
+@media (max-width: 600px) {
+
+    #chamada-historia {
+        padding: 25px 12px;
+    }
+
+    #chamada-historia .chamada-historia-conteudo {
+        padding: 25px 15px;
+    }
+
+    #chamada-historia .chamada-historia-imagens {
+        gap: 6px;
+    }
+
+    #chamada-historia .chamada-historia-imagens img {
+        height: 85px;
+        border-radius: 6px;
+    }
+
+    #chamada-historia p {
+        font-size: 14px;
+    }
+
+    #chamada-historia .chamada-historia-subtitulo {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+}
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #chamada-historia .chamada-historia-imagens img,
+    #chamada-historia .chamada-historia-botao {
+        transition: none;
+    }
+
+    #chamada-historia .chamada-historia-imagens img:hover,
+    #chamada-historia .chamada-historia-botao:hover {
+        transform: none;
+    }
 }
