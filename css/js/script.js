@@ -38,7 +38,6 @@ if (linkWhatsApp && numeroWhatsApp) {
 
 /* WHATSAPP DO CABEÇALHO */
 
-
 const whatsappCabecalho = document.getElementById(
     "whatsapp-cabecalho"
 );
@@ -62,71 +61,6 @@ if (whatsappCabecalho && numeroWhatsApp) {
     whatsappCabecalho.addEventListener("click", function(event) {
         event.preventDefault();
         alert("O WhatsApp comercial será configurado em breve.");
-    });
-
-}
- // FORMULÁRIO DE INTERESSE - WHATSAPP
-
-const formulario = document.getElementById(
-    "formulario-contato"
-);
-
-const mensagemFormulario = document.getElementById(
-    "mensagem-formulario"
-);
-
-if (formulario) {
-
-    formulario.addEventListener("submit", function(event) {
-
-        event.preventDefault();
-
-        // Validar os campos obrigatórios do HTML
-        if (!formulario.reportValidity()) {
-            return;
-        }
-
-        // Capturar os campos preenchidos
-        const dados = new FormData(formulario);
-
-        // Montar a mensagem com os dados do formulário
-        let mensagem = "NOVO CONTATO - SITE e_EBD\n\n";
-
-        for (const [campo, valor] of dados.entries()) {
-
-            if (typeof valor === "string" && valor.trim()) {
-
-                const nomeCampo = campo
-                    .replace(/[-_]/g, " ")
-                    .replace(/\b\w/g, letra => letra.toUpperCase());
-
-                mensagem += nomeCampo + ": " +
-                    valor.trim() + "\n";
-            }
-        }
-
-        mensagem += "\nOlá! Gostaria de conhecer o aplicativo e_EBD.";
-
-        // Preparar o link do WhatsApp
-        const urlWhatsApp =
-            "https://wa.me/" +
-            numeroWhatsApp +
-            "?text=" +
-            encodeURIComponent(mensagem);
-
-        // Abrir o WhatsApp
-        window.open(urlWhatsApp, "_blank", "noopener,noreferrer");
-
-        // Orientar o visitante
-        if (mensagemFormulario) {
-
-            mensagemFormulario.textContent =
-                "WhatsApp aberto com seus dados. " +
-                "Confira a mensagem e toque em Enviar para concluir o contato.";
-
-            mensagemFormulario.style.color = "#102a43";
-        }
-
     });
 
 }

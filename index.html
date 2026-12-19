@@ -61,41 +61,10 @@
     <link rel="icon" type="image/png" href="imagens/favicon.png">
 
     <!-- CSS PRINCIPAL -->
-    <link rel="stylesheet" href="css/style.css?v=4">
+    <link rel="stylesheet" href="css/style.css?v=5">
     <!-- Ajustes exclusivos da página inicial em telas pequenas -->
     <style>
         @media (max-width: 600px) {
-            .cabecalho .cabecalho-conteudo {
-                grid-template-columns: minmax(0, 1fr) 46px;
-                column-gap: 12px;
-            }
-
-            .cabecalho .logo {
-                min-width: 0;
-                gap: 8px;
-                white-space: normal;
-            }
-
-            .cabecalho .logo>a {
-                flex: 0 0 auto;
-            }
-
-            .cabecalho .logo img {
-                display: block;
-                width: clamp(72px, 25vw, 112px);
-                height: auto;
-                margin: 0;
-            }
-
-            .cabecalho .logo-texto {
-                min-width: 0;
-                line-height: 1.25;
-                overflow-wrap: anywhere;
-            }
-
-            .cabecalho .logo-texto h1 {
-                font-size: clamp(20px, 6vw, 27px);
-            }
 
             .plano-card .black-friday-faixa {
                 max-width: 100%;
@@ -103,8 +72,10 @@
                 padding-inline: 12px;
                 font-size: clamp(16px, 5vw, 22px);
             }
+
         }
     </style>
+
 </head>
 
 
@@ -140,7 +111,7 @@
             <nav class="menu" id="menu-principal" aria-label="Menu principal">
 
 
-                <a href="#inicio">Início</a>
+                <a href="#inicio" aria-current="page">Início</a>
 
                 <a href="sobre.html">O que é o e_EBD?</a>
 
@@ -872,7 +843,7 @@
                         <a href="https://play.google.com/store/apps/details?id=com.eebd.app"
                             class="download-google-play" target="_blank" rel="noopener noreferrer">
 
-                            ⬇ Instalar pela Google Play
+                            ⬇ Quero baixar
 
                         </a>
 
@@ -895,53 +866,27 @@
 
             <div class="container">
 
-                <h2>Entre em contato com o e_EBD</h2>
+                <h2>Vamos conversar sobre sua EBD?</h2>
 
                 <p>
-                    Preencha o formulário para receber
-                    informações sobre nosso aplicativo.
+                    Tire suas dúvidas, conheça o aplicativo
+                    e descubra como modernizar a gestão da
+                    Escola Bíblica Dominical da sua igreja.
                 </p>
-
-                <form id="formulario-contato" class="formulario">
-
-                    <label for="nome">Nome completo</label>
-                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
-
-                    <label for="igreja">Nome da igreja</label>
-                    <input type="text" id="igreja" name="igreja" placeholder="Nome da sua igreja" required>
-
-                    <label for="cidade">Cidade / Estado</label>
-                    <input type="text" id="cidade" name="cidade" placeholder="Ex.: Parauapebas / PA" required>
-
-                    <label for="telefone">WhatsApp</label>
-                    <input type="tel" id="telefone" name="telefone" placeholder="(94) 99999-9999" required>
-
-                    <label for="email">E-mail (opcional)</label>
-                    <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com">
-
-                    <label class="aceite-privacidade">
-                        <input type="checkbox" id="consentimento" required>
-                        Concordo em fornecer meus dados
-                        para receber contato sobre o e_EBD.
-                    </label>
-
-                    <button type="submit" class="botao-enviar">
-                        Enviar meu cadastro
-                    </button>
-
-                    <p id="mensagem-formulario" aria-live="polite"></p>
-
-                </form>
 
                 <div class="contato-whatsapp">
 
-                    <h3>Prefere conversar diretamente?</h3>
-
-
                     <a href="https://wa.me/5594992026460?text=Ol%C3%A1%21%20Gostaria%20de%20receber%20informa%C3%A7%C3%B5es%20sobre%20o%20e_EBD."
-                        class="botao-whatsapp" target="_blank" rel="noopener noreferrer">
-                        💬 Fale comigo
+                        class="botao-whatsapp" target="_blank" rel="noopener noreferrer"
+                        aria-label="Conversar com o desenvolvedor do e_EBD pelo WhatsApp">
+
+                        💬 Conversar pelo WhatsApp
+
                     </a>
+
+                    <p>
+                        Atendimento direto com o desenvolvedor do e_EBD.
+                    </p>
 
                 </div>
 
@@ -994,8 +939,6 @@
 
 
     </main>
-
-    <!-- RODAPÉ -->
 
     <!-- RODAPÉ PROFISSIONAL -->
     <footer class="rodape-site">
@@ -1123,7 +1066,7 @@
     </footer>
 
 
-    <script src="css/js/script.js?v=3"></script>
+    <script src="css/js/script.js?v=4"></script>
     <script>
         document.addEventListener("DOMContentLoaded", function () {
 
