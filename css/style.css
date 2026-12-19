@@ -3104,3 +3104,289 @@ main {
         transform: none;
     }
 }
+
+/* ========================================
+   AJUSTE RESPONSIVO DO CABEÇALHO
+======================================== */
+
+@media (min-width: 1024px) {
+
+    .cabecalho .cabecalho-conteudo {
+        width: 100%;
+        max-width: 1600px;
+        margin: 0 auto;
+        padding: 15px 20px;
+        box-sizing: border-box;
+
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .cabecalho .logo {
+        flex-shrink: 0;
+        gap: 10px;
+    }
+
+    .cabecalho .logo img {
+        width: 120px;
+        height: auto;
+        margin-right: 0;
+    }
+
+    .cabecalho .logo-texto h1 {
+        font-size: 26px;
+    }
+
+    .cabecalho .logo-texto span {
+        font-size: 11px;
+    }
+
+    .cabecalho .menu {
+        display: flex;
+        flex: 1;
+        min-width: 0;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .cabecalho .menu a {
+        font-size: 17px;
+        font-weight: 500;
+        white-space: nowrap;
+    }
+
+    .cabecalho .botoes-cabecalho {
+        flex-shrink: 0;
+    }
+
+}
+
+/* ========================================
+   PROVA SOCIAL - DEPOIMENTOS
+======================================== */
+
+.secao-prova-social {
+    background: #102a43;
+    padding: 45px 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+/* CABEÇALHO DA SEÇÃO */
+
+.prova-social-cabecalho {
+    max-width: 750px;
+    margin: 0 auto 30px;
+}
+
+.prova-social-cabecalho span {
+    color: #d4af37;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.prova-social-cabecalho h2 {
+    color: #ffffff;
+    font-size: clamp(24px, 3vw, 34px);
+    line-height: 1.3;
+    margin: 15px 0;
+}
+
+.prova-social-cabecalho p {
+    color: #dce5ed;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* ORGANIZAÇÃO DOS CARTÕES */
+
+.prova-social-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* CARTÕES DOS DEPOIMENTOS */
+
+.prova-social-card {
+    background: #173f63;
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.20);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.prova-social-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.18);
+}
+
+/* DIMENSIONAMENTO DOS VÍDEOS */
+
+.prova-social-card video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: #08192b;
+}
+
+/* IDENTIFICAÇÃO DOS PARTICIPANTES */
+
+.prova-social-card h3 {
+    color: #d4af37;
+    font-size: 21px;
+    margin: 15px 0 5px;
+}
+
+.prova-social-card p {
+    color: #dce5ed;
+    font-size: 14px;
+    margin: 0;
+    padding: 0 15px 20px;
+}
+
+/* BOTÃO DE ACESSO AOS DEPOIMENTOS */
+
+.prova-social-acao {
+    margin-top: 30px;
+}
+
+.prova-social-botao {
+    display: inline-block;
+    padding: 14px 25px;
+    background: linear-gradient(
+        135deg,
+        #d4af37,
+        #f5d77b
+    );
+    color: #102a43;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 9px;
+    transition: transform 0.3s ease;
+}
+
+.prova-social-botao:hover {
+    transform: translateY(-3px);
+}
+
+/* RESPONSIVIDADE MOBILE */
+
+@media (max-width: 600px) {
+
+    .secao-prova-social {
+        padding: 30px 15px;
+    }
+
+    .prova-social-grid {
+        grid-template-columns: 1fr;
+        max-width: 300px;
+        gap: 20px;
+    }
+
+    .prova-social-card h3 {
+        font-size: 19px;
+    }
+
+}
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .prova-social-card,
+    .prova-social-botao {
+        transition: none;
+    }
+
+    .prova-social-card:hover,
+    .prova-social-botao:hover {
+        transform: none;
+    }
+
+}
+/* AVISO DE DISPONIBILIDADE NA GOOGLE PLAY */
+
+.aviso-google-play {
+    background: #102a43;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 15px;
+    border-bottom: 2px solid #d4af37;
+}
+
+.aviso-google-play strong {
+    color: #d4af37;
+    font-size: 22px;
+}
+
+.aviso-google-play p {
+    font-size: 16px;
+    margin: 8px 0 15px;
+}
+
+.aviso-google-play a {
+    display: inline-block;
+    background: #d4af37;
+    color: #102a43;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.aviso-google-play a:hover {
+    background: #f5d77b;
+}
+/* BOTÃO OFICIAL DE INSTALAÇÃO */
+
+.download-google-play {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 16px 30px;
+    background: linear-gradient(
+        135deg,
+        #d4af37,
+        #f5d77b
+    );
+    color: #102a43;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(212, 175, 55, 0.25);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.download-google-play:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(212, 175, 55, 0.45);
+}
+
+/* RESPONSIVIDADE MOBILE */
+
+@media (max-width: 600px) {
+
+    .download-google-play {
+        max-width: 100%;
+        box-sizing: border-box;
+        font-size: 15px;
+        padding: 14px 20px;
+    }
+
+}

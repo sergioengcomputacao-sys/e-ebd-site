@@ -76,7 +76,7 @@
                 white-space: normal;
             }
 
-            .cabecalho .logo > a {
+            .cabecalho .logo>a {
                 flex: 0 0 auto;
             }
 
@@ -109,8 +109,6 @@
 
 
 <body>
-
-    <!-- CABEÇALHO -->
 
     <!-- CABEÇALHO PROFISSIONAL -->
     <header class="cabecalho">
@@ -149,10 +147,11 @@
                 <a href="quemsomosnos.html">Quem somos nós</a>
 
                 <a href="videos.html">Vídeos</a>
+                <a href="depoimentos.html">Depoimentos</a>
 
                 <a href="#planos">Planos</a>
-                <a href="https://drive.google.com/file/d/1xn5FkZiDE4OtEROO8Lg6flvwrmNZCQwz/view?usp=sharing"
-                    target="_blank" rel="noopener noreferrer">
+                <a href="https://play.google.com/store/apps/details?id=com.eebd.app" target="_blank"
+                    rel="noopener noreferrer">
                     ⬇ Download
                 </a>
                 <a href="#contato">Contato</a>
@@ -178,13 +177,22 @@
         </div>
 
     </header>
-    <div class="aviso-play-store">
-        O aplicativo e_EBD está em análise pela
-        Google Play Store. Enquanto isso,
-        <a href="https://drive.google.com/file/d/1Dm0KCk4PSHTzTNOk-aKlIERvzIDki-vB/view?usp=sharing"
-            rel="noopener noreferrer">
-            baixe o aplicativo aqui.
+    <div class="aviso-google-play">
+
+        <strong>
+            O e_EBD chegou à Google Play!
+        </strong>
+
+        <p>
+            Instale agora e experimente 30 dias grátis.
+        </p>
+
+        <a href="https://play.google.com/store/apps/details?id=com.eebd.app" target="_blank" rel="noopener noreferrer">
+
+            ⬇ Instalar aplicativo
+
         </a>
+
     </div>
 
 
@@ -544,51 +552,84 @@
             </div>
 
         </section>
-        <!-- CHAMADA PARA A HISTÓRIA DA ESCRITA -->
 
-        <section id="chamada-historia">
 
-            <div class="chamada-historia-conteudo">
+        <!-- PROVA SOCIAL - DEPOIMENTOS -->
 
-                <span class="chamada-historia-subtitulo">
-                    UMA JORNADA PELA HISTÓRIA
-                </span>
+        <section id="prova-social" class="secao-prova-social">
 
-                <h2>Como chegamos até aqui?</h2>
+            <div class="container">
 
-                <div class="chamada-historia-imagens">
+                <div class="prova-social-cabecalho">
 
-                    <img src="imagens/timeline/01.webp" alt="Pinturas rupestres" loading="lazy">
+                    <span>EXPERIÊNCIAS REAIS</span>
 
-                    <img src="imagens/timeline/03.webp" alt="Papiros" loading="lazy">
+                    <h2>Quem vive a EBD conhece o valor dessa transformação</h2>
 
-                    <img src="imagens/timeline/07.webp" alt="Máquina de escrever" loading="lazy">
-
-                    <img src="imagens/timeline/09.webp" alt="Aplicativo e-EBD" loading="lazy">
+                    <p>
+                        Conheça a experiência de quem está utilizando
+                        o e-EBD na Escola Bíblica Dominical.
+                    </p>
 
                 </div>
 
-                <h3>Das paredes das cavernas à palma da sua mão.</h3>
+                <div class="prova-social-grid">
 
-                <p>
-                    Milhares de anos de evolução transformaram
-                    a maneira como a humanidade registra e
-                    compartilha o conhecimento.
-                    Agora, essa evolução chegou à sua
-                    Escola Bíblica Dominical.
-                </p>
+                    <!-- DEPOIMENTO MARCOS -->
 
-                <a href="historia.html" class="chamada-historia-botao">
+                    <article class="prova-social-card">
 
-                    Explore essa jornada &#8594;
+                        <video controls preload="none" playsinline poster="imagens/thumbnails/marcos.jpg">
 
-                </a>
+                            <source src="imagens/videos/provasocial_marcos.mp4" type="video/mp4">
+
+                            Seu navegador não suporta vídeos.
+
+                        </video>
+
+                        <h3>Pr.Marcos Wesley</h3>
+
+                        <p>Depoimento sobre o e-EBD</p>
+
+                    </article>
+
+                    <!-- DEPOIMENTO RONILDO -->
+
+                    <article class="prova-social-card">
+
+                        <video controls preload="none" playsinline poster="imagens/thumbnails/ronildo.jpg">
+
+                            <source src="imagens/videos/provasocial_ronildo.mp4" type="video/mp4">
+
+                            Seu navegador não suporta vídeos.
+
+                        </video>
+
+                        <h3>Pr. Ronildo Costa</h3>
+
+                        <p>Depoimento sobre o e-EBD</p>
+
+                    </article>
+
+                </div>
+
+                <div class="prova-social-acao">
+
+                    <a href="depoimentos.html" class="prova-social-botao">
+
+                        Conheça nossos depoimentos
+
+                    </a>
+
+                </div>
 
             </div>
 
         </section>
 
-        <!-- FIM DA CHAMADA PARA A HISTÓRIA -->
+
+
+
 
         <section id="planos" class="secao-planos">
 
@@ -829,24 +870,21 @@
                         ORGANIZE A SUA EBD. DEUS SE AGRADA DISSO!
                     </span>
 
-                    <h2>
-                        "Mas tudo deve ser feito com decência e ordem".
-                        <span style="color:#d4af37;">1 Coríntios 14:40</span>
-
-                    </h2>
-
 
                     <div class="download-acoes">
 
-                        <span class="download-em-breve">
-                            Disponível em breve
-                        </span>
+                        <a href="https://play.google.com/store/apps/details?id=com.eebd.app"
+                            class="download-google-play" target="_blank" rel="noopener noreferrer">
+
+                            ⬇ Instalar pela Google Play
+
+                        </a>
 
                     </div>
 
                     <p class="download-observacao">
-                        Em preparação para lançamento
-                        na Google Play.
+                        Disponível para Android.
+                        Experimente 30 dias grátis!
                     </p>
 
                 </div>
@@ -910,6 +948,49 @@
                     </a>
 
                 </div>
+
+            </div>
+
+        </section>
+        <!-- CHAMADA PARA A HISTÓRIA DA ESCRITA -->
+
+        <section id="chamada-historia">
+
+            <div class="chamada-historia-conteudo">
+
+                <span class="chamada-historia-subtitulo">
+                    UMA JORNADA PELA HISTÓRIA
+                </span>
+
+                <h2>Como chegamos até aqui?</h2>
+
+                <div class="chamada-historia-imagens">
+
+                    <img src="imagens/timeline/01.webp" alt="Pinturas rupestres" loading="lazy">
+
+                    <img src="imagens/timeline/03.webp" alt="Papiros" loading="lazy">
+
+                    <img src="imagens/timeline/07.webp" alt="Máquina de escrever" loading="lazy">
+
+                    <img src="imagens/timeline/09.webp" alt="Aplicativo e-EBD" loading="lazy">
+
+                </div>
+
+                <h3>Das paredes das cavernas à palma da sua mão.</h3>
+
+                <p>
+                    Milhares de anos de evolução transformaram
+                    a maneira como a humanidade registra e
+                    compartilha o conhecimento.
+                    Agora, essa evolução chegou à sua
+                    Escola Bíblica Dominical.
+                </p>
+
+                <a href="historia.html" class="chamada-historia-botao">
+
+                    Explore essa jornada &#8594;
+
+                </a>
 
             </div>
 
