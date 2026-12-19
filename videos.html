@@ -3,8 +3,11 @@
 
 <head>
 
-    <!-- Google Analytics 4 - e-EBD -->
+    <meta charset="UTF-8">
+
+    <!-- GOOGLE ANALYTICS 4 -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-2L2GC6YXVG"></script>
+
     <script>
         window.dataLayer = window.dataLayer || [];
 
@@ -16,40 +19,33 @@
         gtag('config', 'G-2L2GC6YXVG');
     </script>
 
-    <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- TÍTULO PARA MECANISMOS DE BUSCA -->
+    <!-- SEO -->
     <title>Central de Treinamentos | e_EBD</title>
 
-    <!-- DESCRIÇÃO PARA O GOOGLE -->
     <meta name="description"
-        content="Aprenda a utilizar o e_EBD com vídeos de treinamento sobre cadastro, professores, alunos, relatórios e convidados.">
+        content="Aprenda a utilizar o e_EBD com treinamentos em vídeo sobre cadastro de igrejas, professores, alunos, convidados e emissão de relatórios.">
 
+    <link rel="canonical" href="https://e-ebd.com.br/videos.html">
 
     <!-- IDENTIFICAÇÃO DO SITE -->
     <meta name="application-name" content="e_EBD">
     <meta name="theme-color" content="#102a43">
 
-
     <!-- COMPARTILHAMENTO EM REDES SOCIAIS -->
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="e_EBD">
 
-    <meta property="og:title" content="e_EBD | Central de Treinamentos">
+    <meta property="og:title" content="Central de Treinamentos | e_EBD">
 
     <meta property="og:description"
-        content="Modernize a gestão da sua Escola Bíblica Dominical com o e_EBD. Professores, classes, alunos, chamadas e relatórios em um só aplicativo.">
-
-    <meta property="og:locale" content="pt_BR">
+        content="Aprenda, passo a passo, como modernizar a gestão da Escola Bíblica Dominical utilizando o e_EBD.">
 
     <meta property="og:url" content="https://e-ebd.com.br/videos.html">
 
-    <meta property="og:image"
-        content="https://sergioengcomputacao-sys.github.io/e-ebd-site/imagens/compartilhamento-ebd-1200x630.jpg">
-
-    <meta property="og:image:secure_url"
-        content="https://sergioengcomputacao-sys.github.io/e-ebd-site/imagens/compartilhamento-ebd-1200x630.jpg">
+    <meta property="og:image" content="https://e-ebd.com.br/imagens/compartilhamento-ebd-1200x630.jpg">
 
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
@@ -57,57 +53,38 @@
 
     <meta property="og:image:alt" content="e_EBD — Escola Bíblica Dominical Digital">
 
-
-
-    <!-- ÍCONE DO SITE e_EBD -->
+    <!-- FAVICON -->
     <link rel="icon" type="image/png" href="imagens/favicon.png">
 
     <!-- CSS PRINCIPAL -->
-    <link rel="stylesheet" href="css/style.css?v=5">
+    <link rel="stylesheet" href="css/style.css?v=6">
+
     <!-- CSS EXCLUSIVO DA CENTRAL DE TREINAMENTOS -->
-    <link rel="stylesheet" href="css/videos.css?v=2">
+    <link rel="stylesheet" href="css/videos.css?v=3">
 
-    <!-- CONTRASTE DOS TEXTOS DA CENTRAL DE TREINAMENTOS -->
-    <style>
-        body.pagina-videos main {
-            background-color: #102940;
-            color: #ffffff;
-        }
 
-        body.pagina-videos #videos .videos-cabecalho h2,
-        body.pagina-videos #videos .video-conteudo h3 {
-            color: #ffffff;
-        }
-
-        body.pagina-videos #videos .videos-subtitulo,
-        body.pagina-videos #videos .video-etiqueta {
-            color: #d4af37;
-        }
-
-        body.pagina-videos #videos .videos-cabecalho p,
-        body.pagina-videos #videos .video-conteudo p {
-            color: #dce6f0;
-        }
-
-        body.pagina-videos #videos .botao-voltar {
-            background-color: #d4af37;
-            color: #102940;
-        }
-    </style>
 </head>
 
 <body class="pagina-videos">
 
+    <!-- CABEÇALHO PROFISSIONAL -->
     <header class="cabecalho">
 
         <div class="container cabecalho-conteudo">
 
             <!-- LOGOTIPO -->
             <div class="logo">
-                <h1>e_EBD</h1>
-                <span>Escola Bíblica Dominical Digital</span>
-            </div>
 
+                <a href="index.html">
+                    <img src="imagens/logomarca.svg" alt="Logomarca e_EBD" width="55" height="55">
+                </a>
+
+                <div class="logo-texto">
+                    <h1>e_EBD</h1>
+                    <span>Escola Bíblica Dominical Digital</span>
+                </div>
+
+            </div>
 
             <!-- BOTÃO DO MENU PARA CELULARES -->
             <button type="button" class="botao-menu-mobile" id="botao-menu-mobile" aria-label="Abrir menu de navegação"
@@ -118,29 +95,32 @@
             <!-- MENU DE NAVEGAÇÃO -->
             <nav class="menu" id="menu-principal" aria-label="Menu principal">
 
-
-                <a href="index.html#inicio">Início</a>
+                <a href="index.html">Início</a>
 
                 <a href="sobre.html">O que é o e_EBD?</a>
 
-                <a href="videos.html" class="menu-ativo" aria-current="page">Vídeos</a>
+                <a href="quemsomosnos.html">Quem somos nós</a>
+
+                <a href="videos.html" aria-current="page">
+                    Vídeos
+                </a>
+
+                <a href="depoimentos.html">Depoimentos</a>
 
                 <a href="index.html#planos">Planos</a>
-                <a href="https://play.google.com/store/apps/details?id=com.eebd.app"
-                    target="_blank" rel="noopener noreferrer">
+
+                <a href="https://play.google.com/store/apps/details?id=com.eebd.app" target="_blank"
+                    rel="noopener noreferrer">
                     ⬇ Download
                 </a>
+
                 <a href="index.html#contato">Contato</a>
 
             </nav>
 
-            <!-- BOTÃO COMERCIAL -->
-
             <!-- BOTÕES DO CABEÇALHO -->
             <div class="botoes-cabecalho">
 
-
-                <!-- BOTÃO WHATSAPP DO CABEÇALHO -->
                 <a href="https://wa.me/5594992026460?text=Ol%C3%A1%21%20Conheci%20o%20site%20e_EBD%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20aplicativo."
                     class="botao-whatsapp-topo" target="_blank" rel="noopener noreferrer"
                     aria-label="Conversar pelo WhatsApp">
@@ -148,7 +128,6 @@
                 </a>
 
             </div>
-
 
         </div>
 
@@ -176,13 +155,15 @@
                     <!-- VÍDEO 01 - CADASTRO INICIAL DA IGREJA -->
                     <article class="video-card">
 
+
                         <div class="video-player">
-                            <video controls preload="none" playsinline
+                            <video controls preload="none" playsinline poster="imagens/thumbnails/cadastro-inicial.jpg"
                                 aria-label="e_EBD - Cadastro Inicial da Igreja">
                                 <source src="imagens/videos/Cadastro%20inicial.mp4" type="video/mp4">
                                 Seu navegador não suporta a reprodução de vídeos.
                             </video>
                         </div>
+
 
                         <div class="video-conteudo">
                             <span class="video-etiqueta">VÍDEO 01</span>
@@ -199,7 +180,7 @@
                     <article class="video-card">
 
                         <div class="video-player">
-                            <video controls preload="none" playsinline
+                            <video controls preload="none" playsinline poster="imagens/thumbnails/acesso-professor.jpg"
                                 aria-label="e_EBD - Concedendo acesso ao professor">
                                 <source src="imagens/videos/concedendoacessoaoprofessor.mp4" type="video/mp4">
                                 Seu navegador não suporta a reprodução de vídeos.
@@ -223,8 +204,10 @@
 
                         <div class="video-player">
                             <video controls preload="none" playsinline
+                                poster="imagens/thumbnails/transferencia-aluno.jpg"
                                 aria-label="e_EBD - Gerenciamento e transferência de alunos">
-                                <source src="imagens/videos/desativar-reativar%20e%20transferir%20aluno.mp4" type="video/mp4">
+                                <source src="imagens/videos/desativar-reativar%20e%20transferir%20aluno.mp4"
+                                    type="video/mp4">
                                 Seu navegador não suporta a reprodução de vídeos.
                             </video>
                         </div>
@@ -246,8 +229,10 @@
 
                         <div class="video-player">
                             <video controls preload="none" playsinline
+                                poster="imagens/thumbnails/gerenciamento-aluno.jpg"
                                 aria-label="e_EBD - Desativação e reativação de alunos">
-                                <source src="imagens/videos/professor%20desativa%20e%20reativa%20aluno.mp4" type="video/mp4">
+                                <source src="imagens/videos/professor%20desativa%20e%20reativa%20aluno.mp4"
+                                    type="video/mp4">
                                 Seu navegador não suporta a reprodução de vídeos.
                             </video>
                         </div>
@@ -268,13 +253,10 @@
                     <article class="video-card">
 
                         <div class="video-player">
-                            <iframe
-                                src="https://www.youtube.com/embed/eqdudF7NAho"
-                                title="e_EBD - Impressão de Relatórios"
-                                loading="lazy"
+                            <iframe src="https://www.youtube.com/embed/eqdudF7NAho"
+                                title="e_EBD - Impressão de Relatórios" loading="lazy"
                                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                referrerpolicy="strict-origin-when-cross-origin"
-                                allowfullscreen>
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
                             </iframe>
                         </div>
 
@@ -293,8 +275,8 @@
                     <article class="video-card">
 
                         <div class="video-player">
-                            <video controls preload="none" playsinline
-                                aria-label="e_EBD - Como conceder acesso a convidados">
+                            <video controls preload="none" playsinline poster="imagens/thumbnails/acesso-convidado.jpg"
+                                aria-label="e_EBD - Concedendo acesso a convidados">
                                 <source src="imagens/videos/convidado.mp4" type="video/mp4">
                                 Seu navegador não suporta a reprodução de vídeos.
                             </video>
@@ -314,6 +296,34 @@
                     </article>
 
                 </div>
+                <!-- CHAMADA COMERCIAL PARA INSTALAÇÃO -->
+
+                <div class="videos-cta">
+
+                    <span class="videos-cta-destaque">
+                        COLOQUE O APRENDIZADO EM PRÁTICA
+                    </span>
+
+                    <h2>Sua EBD merece essa transformação.</h2>
+
+                    <p>
+                        Experimente todas as funcionalidades do e_EBD
+                        e descubra uma nova maneira de gerenciar
+                        sua Escola Bíblica Dominical.
+                    </p>
+
+                    <a href="https://play.google.com/store/apps/details?id=com.eebd.app" class="download-google-play"
+                        target="_blank" rel="noopener noreferrer">
+
+                        ⬇ INSTALE GRÁTIS!
+
+                    </a>
+
+                    <p class="videos-cta-observacao">
+                        30 dias de teste gratuito • Disponível para Android
+                    </p>
+
+                </div>
 
                 <div class="videos-acoes">
                     <a href="index.html" class="botao-voltar">
@@ -327,6 +337,7 @@
 
     </main>
 
+
     <footer class="rodape-site">
 
         <div class="container">
@@ -337,18 +348,33 @@
                     <h2>e_EBD</h2>
                     <p>Escola Bíblica Dominical Digital</p>
                     <p>
-                        Mantenha seus relatórios mais organizados.
+                        Tecnologia a serviço do ensino da Palavra de Deus.
                     </p>
                 </div>
 
                 <div class="rodape-links">
+
                     <h3>Links úteis</h3>
 
-                    <a href="index.html#inicio">Início</a>
+                    <a href="index.html">Início</a>
+
+                    <a href="sobre.html">O que é o e_EBD?</a>
+
+                    <a href="quemsomosnos.html">Quem somos nós</a>
+
                     <a href="videos.html">Vídeos</a>
+
+                    <a href="depoimentos.html">Depoimentos</a>
+
                     <a href="index.html#planos">Planos</a>
-                    <a href="index.html#download">Download</a>
+
+                    <a href="https://play.google.com/store/apps/details?id=com.eebd.app" target="_blank"
+                        rel="noopener noreferrer">
+                        Download
+                    </a>
+
                     <a href="index.html#contato">Contato</a>
+
                 </div>
 
                 <div class="rodape-links">
@@ -425,52 +451,33 @@
 
 
             <div class="rodape-inferior">
-                <p>
-                    © 2026 e_EBD.
-                    Todos os direitos reservados.
+
+                <!-- IDENTIFICAÇÃO EMPRESARIAL -->
+                <div class="dados-empresa">
+
+                    <p class="nome-empresa">
+                        Terceiriza! Soluções Empresariais
+                    </p>
+
+                    <p class="cnpj-empresa">
+                        CNPJ: 65.446.463/0001-27
+                    </p>
+
+                </div>
+
+                <!-- DIREITOS AUTORAIS -->
+                <p class="direitos-autorais">
+                    © 2026 e_EBD. Todos os direitos reservados.
                 </p>
+
             </div>
 
         </div>
 
     </footer>
 
-    <!-- MENU MOBILE DA PÁGINA DE TREINAMENTOS -->
-    <script>
-        const botaoMenu = document.getElementById("botao-menu-mobile");
-        const menuPrincipal = document.getElementById("menu-principal");
-
-        if (botaoMenu && menuPrincipal) {
-
-            function definirMenu(aberto) {
-                menuPrincipal.classList.toggle("menu-aberto", aberto);
-                botaoMenu.setAttribute("aria-expanded", String(aberto));
-                botaoMenu.setAttribute("aria-label", aberto
-                    ? "Fechar menu de navegação"
-                    : "Abrir menu de navegação");
-                botaoMenu.textContent = aberto ? "✕" : "☰";
-            }
-
-            botaoMenu.addEventListener("click", function () {
-                definirMenu(botaoMenu.getAttribute("aria-expanded") !== "true");
-            });
-
-            menuPrincipal.querySelectorAll("a").forEach(function (link) {
-                link.addEventListener("click", function () {
-                    definirMenu(false);
-                });
-            });
-
-            document.addEventListener("keydown", function (event) {
-                if (event.key === "Escape" &&
-                    botaoMenu.getAttribute("aria-expanded") === "true") {
-                    definirMenu(false);
-                    botaoMenu.focus();
-                }
-            });
-
-        }
-    </script>
+    <!-- JAVASCRIPT PRINCIPAL -->
+    <script src="css/js/script.js?v=4"></script>
 
 </body>
 

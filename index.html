@@ -61,20 +61,8 @@
     <link rel="icon" type="image/png" href="imagens/favicon.png">
 
     <!-- CSS PRINCIPAL -->
-    <link rel="stylesheet" href="css/style.css?v=5">
+    <link rel="stylesheet" href="css/style.css?v=6">
     <!-- Ajustes exclusivos da página inicial em telas pequenas -->
-    <style>
-        @media (max-width: 600px) {
-
-            .plano-card .black-friday-faixa {
-                max-width: 100%;
-                white-space: normal;
-                padding-inline: 12px;
-                font-size: clamp(16px, 5vw, 22px);
-            }
-
-        }
-    </style>
 
 </head>
 
@@ -148,37 +136,25 @@
         </div>
 
     </header>
+    <!-- CHAMADA PARA INSTALAÇÃO -->
     <div class="aviso-google-play">
 
-        <strong>
-            O e_EBD chegou à Google Play!
-        </strong>
+        <a href="https://play.google.com/store/apps/details?id=com.eebd.app" target="_blank" rel="noopener noreferrer"
+            aria-label="Instalar gratuitamente o e_EBD pela Google Play">
 
-        <p>
-            Instale agora e experimente 30 dias grátis.
-        </p>
-
-        <a href="https://play.google.com/store/apps/details?id=com.eebd.app" target="_blank" rel="noopener noreferrer">
-
-            ⬇ Instalar aplicativo
+            ⬇ INSTALE GRÁTIS!
 
         </a>
+
+        <p>
+            Experimente por 30 dias grátis.
+        </p>
 
     </div>
 
 
     <!-- CONTEÚDO PRINCIPAL -->
     <main>
-        <!-- VERSÍCULO EXCLUSIVO PARA CELULARES -->
-        <div class="versiculo-mobile">
-            <p>
-                “Servi uns aos outros, cada um conforme o dom
-                que recebeu, como bons despenseiros da
-                multiforme graça de Deus.”
-                <span>1 Pedro 4:10</span>
-            </p>
-        </div>
-
 
         <!-- SLOGAN PRINCIPAL DO E_EBD -->
         <section class="slogan-principal">
@@ -313,9 +289,13 @@
 
                 <!-- VÍDEO COMERCIAL: substitua o arquivo pelo novo vídeo -->
                 <div class="apresentacao-video">
-                    <video controls preload="none" playsinline aria-label="Apresentação comercial do e_EBD">
+                    <video controls preload="none" playsinline poster="imagens/thumbnails/comercial.jpg"
+                        aria-label="Apresentação comercial do e_EBD">
+
                         <source src="imagens/videos/comercial.mp4" type="video/mp4">
+
                         Seu navegador não suporta a reprodução de vídeos.
+
                     </video>
                 </div>
 
@@ -621,20 +601,18 @@
                 <div class="plano-card">
 
                     <span class="plano-etiqueta">
-                        PLANO ANUAL
+                        PLANO ANUAL POR IGREJA
                     </span>
 
+                    <!-- APRESENTAÇÃO DA OFERTA -->
 
-                    <!-- PROMOÇÃO BLACK FRIDAY -->
-                    <div class="black-friday-oferta">
+                    <div class="plano-oferta">
 
-                        <div class="black-friday-faixa">
-                            BLACK FRIDAY
-                        </div>
+                        <h3>Invista na evolução da sua EBD</h3>
 
-                        <p class="black-friday-seta">
-                            ↓ OFERTA ESPECIAL DE LANÇAMENTO ↓
-                        </p>
+                        <span class="plano-lancamento">
+                            OFERTA ESPECIAL DE LANÇAMENTO
+                        </span>
 
                         <p class="preco-antigo">
                             De <del>R$ 500,00</del> por apenas
@@ -642,43 +620,57 @@
 
                         <div class="plano-preco">
                             <strong>R$ 300,00</strong>
-                            <span>Equivalente a R$ 25,00 por mês</span>
+                            <span>Por ano, para toda a igreja</span>
                         </div>
 
-                        <div class="black-friday-desconto">
-                            40% DESCONTO
+                        <p class="plano-equivalencia">
+                            Equivalente a R$ 25,00 por mês
+                        </p>
+
+                        <div class="plano-desconto">
+                            Economize R$ 200,00 • 40% de desconto
                         </div>
-
-                        <p style="color: #f6d879;
-          font-size: 20px;
-          font-weight: bold;">
-                            Economize R$ 200,00
-                        </p>
-
-                        <p class="black-friday-urgencia">
-                            APROVEITE ANTES DE FINALIZAR O ANO!
-                        </p>
 
                     </div>
 
+                    <!-- BENEFÍCIOS DA ASSINATURA -->
 
                     <div class="plano-beneficios">
 
-                        <p>✓ Acesso a todas as funções do App e_EBD</p>
+                        <p>✓ Acesso a todas as funcionalidades</p>
+
+                        <p>✓ Gestão de turmas, alunos e professores</p>
+
+                        <p>✓ Controle de frequência</p>
+
+                        <p>✓ Relatórios digitais e em PDF</p>
+
+                        <p>✓ Ranking de frequência</p>
+
+                        <p>✓ Sem assinaturas individuais para professores</p>
+
+                        <p>✓ 30 dias de teste gratuito</p>
 
                     </div>
 
-                    <a href="#contato" class="plano-botao">
-                        Cadastrar minha igreja
+                    <!-- BOTÃO DE INSTALAÇÃO -->
+
+                    <a href="https://play.google.com/store/apps/details?id=com.eebd.app" class="plano-botao"
+                        target="_blank" rel="noopener noreferrer">
+
+                        ⬇ INSTALE GRÁTIS!
+
                     </a>
 
                     <p class="plano-observacao">
-                        Os professores não precisam contratar
-                        assinaturas individuais.
+                        Experimente por 30 dias antes de contratar.
+                    </p>
+
+                    <p class="plano-disponibilidade">
+                        Disponível para Android na Google Play.
                     </p>
 
                 </div>
-
             </div>
 
         </section>
