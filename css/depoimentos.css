@@ -46,11 +46,12 @@
 
 .depoimentos-container {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 30px;
-    max-width: 1000px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1200px;
     margin: 0 auto;
     padding: 50px 20px;
+    box-sizing: border-box;
 }
 
 /* CARDS */
@@ -147,9 +148,17 @@
     font-size: 14px;
     color: #e1e8f0;
 }
+/* RESPONSIVIDADE PARA TABLETS */
 
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .depoimentos-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+}
 /* RESPONSIVIDADE */
-
 @media (max-width: 768px) {
 
     .depoimentos-container {
