@@ -1,0 +1,19 @@
+warning: in the working copy of 'css/style.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'depoimentos.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'historia.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'index.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'privacidade.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'quemsomosnos.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'sobre.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'termos.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'videos.html', LF will be replaced by CRLF the next time Git touches it
+ css/style.css     | 81 [32m++++++++++++++++++++++++++++++++++++++++++++++++++++++[m[31m-[m
+ depoimentos.html  | 74 [32m++++++++++++++++++++++++++[m[31m------------------------[m
+ historia.html     |  2 [32m+[m[31m-[m
+ index.html        | 80 [32m+++++++++++++++++++++++++++++[m[31m-------------------------[m
+ privacidade.html  |  2 [32m+[m[31m-[m
+ quemsomosnos.html | 70 [32m++++++++++++++++++++++++[m[31m-----------------------[m
+ sobre.html        | 70 [32m++++++++++++++++++++++++[m[31m-----------------------[m
+ termos.html       |  2 [32m+[m[31m-[m
+ videos.html       | 70 [32m++++++++++++++++++++++++[m[31m-----------------------[m
+ 9 files changed, 276 insertions(+), 175 deletions(-)

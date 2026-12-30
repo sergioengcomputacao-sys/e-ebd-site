@@ -3682,3 +3682,82 @@ main {
     margin-left: 8px;
     white-space: nowrap;
 }
+
+
+/* ===================================
+   REDES SOCIAIS - PADRÃO DOURADO
+=================================== */
+
+.rodape-redes {
+    text-align: center;
+    padding: 30px 0;
+}
+
+.rodape-redes h3 {
+    color: #f1d18a;
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+}
+
+.redes-sociais-logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.redes-sociais-logos a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 54px;
+    height: 54px;
+
+    background-color: #f1d18a;
+    color: #0c303e;
+
+    border-radius: 50%;
+    text-decoration: none;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.redes-sociais-logos a svg {
+    width: 27px;
+    height: 27px;
+}
+
+.redes-sociais-logos a:hover {
+    transform: translateY(-5px) scale(1.08);
+    box-shadow: 0 5px 20px rgba(241, 209, 138, 0.35);
+}
+
+.redes-sociais-logos a:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 4px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .rodape-redes h3 {
+        font-size: 19px;
+    }
+
+    .redes-sociais-logos a {
+        width: 48px;
+        height: 48px;
+    }
+
+    .redes-sociais-logos a svg {
+        width: 24px;
+        height: 24px;
+    }
+}
+
